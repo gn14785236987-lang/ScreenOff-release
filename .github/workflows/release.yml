@@ -1,0 +1,28 @@
+name: Make Release from APK
+
+on:
+  push:
+    branches: [ main ]
+    paths: [ 'latest.json' ]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read latest.json
+        id: v
+        run: |
+          echo "build=$(jq -r .build latest.json)" >> "$GITHUB_OUTPUT"
+          echo "name=$(jq -r .name latest.json)" >> "$GITHUB_OUTPUT"
+          jq -r .notes latest.json > notes.txt
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v0.1.${{ steps.v.outputs.build }}
+          name: 關螢幕播放 v0.1.${{ steps.v.outputs.build }}
+          body_path: notes.txt
+          files: apk/${{ steps.v.outputs.name }}
+          make_latest: true
