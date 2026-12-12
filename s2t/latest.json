@@ -1,5 +1,5 @@
 {
-  "build": 110,
-  "name": "S2T-v0.1.110.apk",
-  "notes": "所有操作集中到懸浮按鈕：短按錄音、長按切換\n\n- 短按：在三星＝切到豆包並開始錄音；在豆包＝按語音鍵（開始／結束錄音，點同一個位置）\n- 長按：只切換輸入法（三星 ⇄ 豆包）\n- 按鈕顏色：藍＝三星、綠＝豆包、紅■＝錄音中（推測狀態，換鍵盤就重置）\n- 第一次短按若還沒指定語音鍵，直接跳出指定畫面，點一下就記住並開始錄音\n- App 內「重新指定語音鍵位置」：清除後下次短按重新點選\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwhBEhU2pG4UUwbRSpdf"
+  "build": 111,
+  "name": "S2T-v0.1.111.apk",
+  "notes": "結束錄音後自動切回三星\n\n- 用懸浮按鈕結束錄音後，至少等設定的延遲（預設 1.5 秒），而且輸入框文字連續 1 秒沒再變（豆包辨識完），才自動切回打字輸入法；最多等 10 秒\n- 等待中按鈕變橘色 ↩；這時再短按＝取消並重新錄音，長按也會取消\n- App 內可開關此功能、用 ±0.5 秒調整最少等待時間（0.5～5 秒）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwhBEhU2pG4UUwbRSpdf"
 }
