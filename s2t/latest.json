@@ -1,5 +1,5 @@
 {
-  "build": 109,
-  "name": "S2T-v0.1.109.apk",
-  "notes": "新增 App 內自動更新\n\n- 打開 App 會自動檢查新版，最上方按鈕顯示結果\n- 有新版時，點同一顆按鈕：下載（顯示進度）→ 跳出系統安裝畫面\n- 第一次會先請你允許「安裝未知應用程式」\n- 更新來源是公開發布區，不需要任何金鑰\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwhBEhU2pG4UUwbRSpdf"
+  "build": 110,
+  "name": "S2T-v0.1.110.apk",
+  "notes": "所有操作集中到懸浮按鈕：短按錄音、長按切換\n\n- 短按：在三星＝切到豆包並開始錄音；在豆包＝按語音鍵（開始／結束錄音，點同一個位置）\n- 長按：只切換輸入法（三星 ⇄ 豆包）\n- 按鈕顏色：藍＝三星、綠＝豆包、紅■＝錄音中（推測狀態，換鍵盤就重置）\n- 第一次短按若還沒指定語音鍵，直接跳出指定畫面，點一下就記住並開始錄音\n- App 內「重新指定語音鍵位置」：清除後下次短按重新點選\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwhBEhU2pG4UUwbRSpdf"
 }
