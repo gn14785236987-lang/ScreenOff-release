@@ -1,0 +1,5 @@
+{
+  "build": 109,
+  "name": "S2T-v0.1.109.apk",
+  "notes": "新增 App 內自動更新\n\n- 打開 App 會自動檢查新版，最上方按鈕顯示結果\n- 有新版時，點同一顆按鈕：下載（顯示進度）→ 跳出系統安裝畫面\n- 第一次會先請你允許「安裝未知應用程式」\n- 更新來源是公開發布區，不需要任何金鑰\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwhBEhU2pG4UUwbRSpdf"
+}
