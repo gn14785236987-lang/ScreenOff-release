@@ -1,5 +1,5 @@
 {
-  "build": 100,
-  "name": "ScreenOff-v0.1.100.apk",
-  "notes": "自動更新改讀發布區的 latest.json\n\n- 檢查更新改成讀公開發布區的 latest.json，下載 apk/ 資料夾裡的安裝檔（一樣不需要金鑰）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwh98oDGMWzncXqfx7gy"
+  "build": 102,
+  "name": "ScreenOff-v0.1.102.apk",
+  "notes": "新增通知列控制、修正懸浮按鈕跑出畫面\n\n- 開紅果時通知列出現「關閉螢幕／取消」「隱藏懸浮／顯示懸浮」\n- 懸浮按鈕在全螢幕、橫向時不會再跑到畫面外\n- 新增「通知列控制」開關與「設為電池不受限制」按鈕"
 }
