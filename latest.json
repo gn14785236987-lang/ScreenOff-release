@@ -1,0 +1,5 @@
+{
+  "build": 100,
+  "name": "ScreenOff-v0.1.100.apk",
+  "notes": "自動更新改讀發布區的 latest.json\n\n- 檢查更新改成讀公開發布區的 latest.json，下載 apk/ 資料夾裡的安裝檔（一樣不需要金鑰）\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwh98oDGMWzncXqfx7gy"
+}
