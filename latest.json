@@ -1,5 +1,5 @@
 {
-  "build": 105,
-  "name": "ScreenOff-v0.1.105.apk",
-  "notes": "自動更新改成背景自動安裝\n\n- 開紅果時最多每 30 分鐘檢查一次新版（原本 6 小時）\n- 有新版且 Shizuku 開著：先在背景下載好，等你離開紅果時自動安裝，不用按任何東西，也不會打斷看劇\n- Shizuku 沒開時維持原本做法：跳通知，點一下更新\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwh98oDGMWzncXqfx7gy"
+  "build": 112,
+  "name": "ScreenOff-v0.1.112.apk",
+  "notes": "支援 YouTube 等更多 App\n\n- 懸浮按鈕和通知列控制不再只限紅果：YouTube、抖音、嗶哩嗶哩、Instagram、Facebook、X、Paramount+、Google TV、Samsung 網際網路、Chrome、Edge 在前景時也會出現\n- App 首頁新增「要出現控制項的 App」勾選清單（預設全勾，沒裝的會標示未安裝）\n- 通知標題會顯示目前是哪個 App\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_018UGwh98oDGMWzncXqfx7gy"
 }
